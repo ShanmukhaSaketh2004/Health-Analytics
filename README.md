@@ -66,6 +66,9 @@ The application follows a full-stack architecture where a Streamlit-based fronte
 # Database Design
 
 The system uses a relational MySQL database designed with proper relationships and constraints.
+<p align="center">
+  <img src="images/3NF Schema.png" alt="ER Model" width="700"/>
+</p>
 
 ## Main Entities
 
