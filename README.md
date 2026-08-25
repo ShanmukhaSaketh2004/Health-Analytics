@@ -135,10 +135,6 @@ Stores patient health measurements:
 
 # Project Structure
 
----
-
-# File Description
-
 ## app.py
 
 Main Streamlit application responsible for:
