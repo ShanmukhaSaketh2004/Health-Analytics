@@ -58,9 +58,9 @@ The application follows a full-stack architecture where a Streamlit-based fronte
                |
       Python Backend Layer
                |
-    ------------------------
-    |                      |
-    
+    -------------------------------------------------
+    |                                               |
+    db_config.py, crud_operations.py           Railway Cloud MySQL Database
 ---
 
 # Database Design
